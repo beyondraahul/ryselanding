@@ -3,106 +3,352 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ryse — Billing &amp; Inventory Software for Pharmacies &amp; Retail</title>
-<meta name="description" content="Ryse is a cloud billing, inventory and accounting platform for pharmacies and retail stores in India.">
+<title>Ryse — Billing, Inventory &amp; Accounting for Pharmacy, Retail &amp; Wholesale</title>
+<meta name="description" content="Ryse is an all-in-one billing, inventory and accounting platform for pharmacies, retail stores and distributors — multi-firm, multi-location, mobile apps, auto bank reconciliation and 24-hour support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="site">
+<header class="site-header">
   <div class="container">
-    <div class="logo">Ry<span>se</span></div>
-    <nav>
+    <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav class="nav" id="nav">
       <a href="#features">Features</a>
+      <a href="#apps">Mobile apps</a>
+      <a href="#why">Why Ryse</a>
       <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a href="https://app.myryse.in" class="btn" style="padding:8px 16px;color:#fff">Sign in</a>
     </nav>
+    <div class="nav-cta">
+      <a href="https://app.myryse.in" class="btn btn-ghost">Sign in</a>
+      <a href="contact.html" class="btn btn-primary">Book a demo</a>
+    </div>
   </div>
 </header>
 
-<main>
-  <div class="container hero">
-    <h1>Billing, inventory and accounts for your pharmacy or retail store.</h1>
-    <p class="lead">Ryse is a cloud platform that runs your counter billing, stock, purchases,
-      GST returns and customer credit from one place — on desktop and mobile.</p>
-    <a href="#pricing" class="btn">View pricing</a>
-    <a href="contact.html" class="btn secondary">Talk to us</a>
-  </div>
-
-  <section id="features">
-    <div class="container">
-      <h2>What Ryse does</h2>
-      <div class="grid">
-        <div class="card"><h3>Counter &amp; wholesale billing</h3><p>Fast retail and B2B invoicing with barcode, batch, expiry and loose-pack support.</p></div>
-        <div class="card"><h3>Inventory &amp; purchases</h3><p>Live stock, purchase entry, supplier ledgers, expiry and low-stock alerts.</p></div>
-        <div class="card"><h3>Accounts &amp; GST</h3><p>Day book, cash &amp; bank, customer/supplier outstanding and GST-ready reports.</p></div>
-        <div class="card"><h3>Customer credit</h3><p>Track khata balances, send payment reminders and collect via UPI.</p></div>
-        <div class="card"><h3>Mobile app</h3><p>Bill, check stock and see collections from your phone, in sync with the web app.</p></div>
-        <div class="card"><h3>Multi-store</h3><p>Run more than one location under a single company with role-based access.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="pricing">
-    <div class="container">
-      <h2>Pricing</h2>
-      <div class="price">
-        <div class="plan">
-          <h3>Starter</h3>
-          <div class="amt">₹499<small>/month</small></div>
-          <ul><li>1 store, 1 user</li><li>Billing &amp; inventory</li><li>Basic reports</li><li>Email support</li></ul>
-        </div>
-        <div class="plan featured">
-          <h3>Business</h3>
-          <div class="amt">₹999<small>/month</small></div>
-          <ul><li>1 store, 5 users</li><li>Accounts &amp; GST reports</li><li>Mobile app</li><li>UPI collection</li><li>Priority support</li></ul>
-        </div>
-        <div class="plan">
-          <h3>Multi-store</h3>
-          <div class="amt">₹1,999<small>/month</small></div>
-          <ul><li>Up to 3 stores</li><li>All Business features</li><li>Consolidated reports</li><li>Onboarding help</li></ul>
-        </div>
-      </div>
-      <p style="color:var(--muted);font-size:14px;margin-top:16px">Prices exclusive of GST. Annual plans available. Contact us for a free trial.</p>
-    </div>
-  </section>
-
-  <section id="about-short">
-    <div class="container">
-      <h2>About Ryse</h2>
-      <p style="max-width:680px;color:var(--muted)">Ryse is built and operated in India for chemist shops, medical stores and
-        small retail businesses that need a simple, reliable way to bill and manage stock.
-        Read more <a href="about.html">about us</a> or <a href="contact.html">get in touch</a>.</p>
-    </div>
-  </section>
-</main>
-
-<footer class="site">
+<!-- HERO -->
+<section class="hero">
   <div class="container">
-    <div class="cols">
+    <div class="reveal">
+      <span class="eyebrow">Made in Varanasi · Built for Indian businesses</span>
+      <h1>One platform to bill, stock and account your whole business.</h1>
+      <p class="lead">Ryse runs counter and wholesale billing, inventory, GST and accounts for
+        pharmacies, retail shops and distributors — across multiple firms and locations,
+        on desktop and mobile, with bank reconciliation that matches itself.</p>
+      <div class="cta-row">
+        <a href="#pricing" class="btn btn-primary btn-lg">See pricing</a>
+        <a href="contact.html" class="btn btn-ghost btn-lg">Talk to our team</a>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Multi-firm billing</span>
+        <span class="pill">Retail + Wholesale</span>
+        <span class="pill">Auto reconciliation</span>
+        <span class="pill">Multi-location</span>
+        <span class="pill">24-hour support</span>
+      </div>
+      <div class="trust">Support that <b>resolves your issue within 24 hours</b> — every time.</div>
+    </div>
+
+    <div class="reveal">
+      <div class="hero-card">
+        <div class="hc-top">
+          <span class="hc-title">Tax Invoice · Ryse</span>
+          <span class="hc-badge">Paid · UPI</span>
+        </div>
+        <div class="hc-line"><span>Paracetamol 500 · B/EXP 09-27</span><b>₹24.00</b></div>
+        <div class="hc-line"><span>Amoxycillin 250 · strip</span><b>₹86.50</b></div>
+        <div class="hc-line"><span>Cough syrup 100ml</span><b>₹112.00</b></div>
+        <div class="hc-line"><span>GST (12%)</span><b>₹26.70</b></div>
+        <div class="hc-total"><span>Total</span><span>₹249.20</span></div>
+        <div class="hc-chips">
+          <div class="hc-chip"><b>3.2s</b><span>bill time</span></div>
+          <div class="hc-chip"><b>Auto</b><span>stock updated</span></div>
+          <div class="hc-chip"><b>Synced</b><span>to accounts</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAT STRIP -->
+<section class="stats">
+  <div class="container">
+    <div class="stat reveal"><b>Multi-firm</b><span>Bill many firms from one login</span></div>
+    <div class="stat reveal"><b>Retail + B2B</b><span>Counter and wholesale in one screen</span></div>
+    <div class="stat reveal"><b>&lt;24 hrs</b><span>Support resolution promise</span></div>
+    <div class="stat reveal"><b>Web + Mobile</b><span>Owner app &amp; customer app</span></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Features</span>
+      <h2>Everything your counter needs — nothing you don't</h2>
+      <p class="sub">Built with chemists and distributors, refined every week. If a workflow
+        doesn't fit your shop, we add it.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card reveal"><div class="ico">🧾</div><h3>Multi-firm billing</h3><p>Run several GST firms under one company. Switch firm, series and place of supply without logging out.</p></div>
+      <div class="card reveal"><div class="ico">💊</div><h3>Pharmacy retail &amp; wholesale</h3><p>Batch, expiry, schedule-H, loose-pack and rate-per-unit for the counter; slabs, credit terms and dispatch for B2B.</p></div>
+      <div class="card reveal"><div class="ico">📦</div><h3>Inventory &amp; expiry control</h3><p>Live stock, near-expiry and short-stock alerts, purchase entry, and one-tap returns to the supplier.</p></div>
+      <div class="card reveal"><div class="ico">📊</div><h3>Perfect accounting</h3><p>Every bill posts to the ledger the moment it is saved. Day book, cash &amp; bank, P&amp;L and balance sheet always tally.</p></div>
+      <div class="card reveal"><div class="ico">🏦</div><h3>Auto bank reconciliation</h3><p>Connect your bank and payment feeds. Ryse matches receipts and payouts to entries automatically and flags the odd one out.</p></div>
+      <div class="card reveal"><div class="ico">🏬</div><h3>Multi-location, done right</h3><p>Each branch keeps its own stock, counter and staff, while owners see consolidated sales, stock and profit in one view.</p></div>
+      <div class="card reveal"><div class="ico">🧮</div><h3>GST returns ready</h3><p>GSTR-1, GSTR-3B and purchase-register exports that reconcile with your books — no month-end scramble.</p></div>
+      <div class="card reveal"><div class="ico">🤝</div><h3>Customer credit (khata)</h3><p>Track outstanding per customer, set limits, send reminders and collect on UPI — reconciled back automatically.</p></div>
+      <div class="card reveal"><div class="ico">🔌</div><h3>All your integrations</h3><p>Payment gateway, UPI, bank statements, e-invoice and tally-style exports — connected once, reconciled forever.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT: accounting + reconciliation -->
+<section class="section">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">Accounting &amp; reconciliation</span>
+      <h2>Books that close themselves</h2>
+      <p class="sub" style="margin-bottom:0">Sales, purchases, payments and bank movement all land in
+        the same ledger in real time. Reconciliation isn't a monthly job — it's already done.</p>
+      <ul class="check-list">
+        <li>Bank &amp; UPI feeds matched to entries automatically, mismatches highlighted</li>
+        <li>Cash, bank, card and credit tender split captured on every bill</li>
+        <li>Best-in-market accuracy — P&amp;L, balance sheet and GST always agree</li>
+        <li>Auditor-ready exports whenever you need them</li>
+      </ul>
+    </div>
+    <div class="split-media reveal">
+      <div class="mini"><span>HDFC ····4821 — credit ₹12,400</span><span class="tag g">matched</span></div>
+      <div class="mini"><span>UPI settlement — ₹8,190</span><span class="tag g">matched</span></div>
+      <div class="mini"><span>Cash deposit — ₹5,000</span><span class="tag g">matched</span></div>
+      <div class="mini"><span>Unknown credit — ₹640</span><span class="tag">review</span></div>
+      <div class="mini"><b>Reconciled</b><b>98.4%</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT: multi-location -->
+<section class="section">
+  <div class="container split rev">
+    <div class="split-media reveal">
+      <div class="mini"><b>Lahurabir — main</b><span class="tag">₹1.42L today</span></div>
+      <div class="mini"><b>Sigra — branch</b><span class="tag">₹86,300 today</span></div>
+      <div class="mini"><b>Warehouse — B2B</b><span class="tag">₹3.10L today</span></div>
+      <div class="mini"><span>Stock transfer · Sigra → Main</span><span class="tag g">in transit</span></div>
+      <div class="mini"><b>Group total</b><b>₹5.38L</b></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Multi-location</span>
+      <h2>Every branch its own shop — one clear picture for you</h2>
+      <p class="sub" style="margin-bottom:0">Each location bills independently with its own stock and staff.
+        Owners get consolidated sales, stock, expiry and profit across all of them, live.</p>
+      <ul class="check-list">
+        <li>Branch-wise stock, pricing and user roles</li>
+        <li>One-tap stock transfers with in-transit tracking</li>
+        <li>Consolidated dashboards and group-level GST</li>
+        <li>Open a new location in minutes, not days</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- APPS -->
+<section class="section" id="apps">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Mobile</span>
+      <h2>Two apps. Your whole counter in your pocket.</h2>
+      <p class="sub">Everything stays in sync with the web app — bill from the shop floor, and let
+        customers carry their bills and khata with them.</p>
+    </div>
+    <div class="apps">
+      <div class="app reveal">
+        <div class="ico">📱</div>
+        <h3>Ryse for Business</h3>
+        <p>For owners and staff — run the shop from anywhere.</p>
+        <ul>
+          <li>Bill, add purchases and check stock on the move</li>
+          <li>Live sales, collections and cash position</li>
+          <li>Approve credit, send payment reminders</li>
+          <li>Same data as the web app, instantly synced</li>
+        </ul>
+      </div>
+      <div class="app reveal">
+        <div class="ico">🛍️</div>
+        <h3>Ryse for Customers</h3>
+        <p>A branded app for your customers — loyalty without the paperwork.</p>
+        <ul>
+          <li>All past bills and prescriptions in one place</li>
+          <li>See khata balance and pay on UPI</li>
+          <li>Reorder regular medicines in a tap</li>
+          <li>Refill and expiry reminders</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section" id="why">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">Why Ryse</span>
+      <h2>Software that bends to your shop — not the other way around</h2>
+      <p class="sub" style="margin-bottom:0">We're a small team that answers the phone. You get a product
+        that keeps improving and a partner that actually listens.</p>
+    </div>
+    <div class="reveal">
+      <ul class="check-list" style="margin-top:0">
+        <li><b>Flexible by design</b> — series, pricing, print formats and workflows configured to how you already work</li>
+        <li><b>Features on request</b> — tell us what your business needs and we build it into your plan</li>
+        <li><b>Dedicated to customers</b> — onboarding, data migration and training handled with you</li>
+        <li><b>24-hour resolution</b> — raise an issue, get it fixed within a day</li>
+        <li><b>Best-in-market accounting</b> — accuracy and reconciliation you can hand straight to your auditor</li>
+        <li><b>Made in India</b> — built in Varanasi, priced for Indian businesses</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>Simple plans. No surprises.</h2>
+      <p class="sub">Start with a free trial. Move up any time. Prices exclude GST.</p>
+    </div>
+    <div class="price">
+      <div class="plan reveal">
+        <h3>Starter</h3>
+        <div class="amt">₹499<small>/mo</small></div>
+        <div class="who">Single shop finding its feet</div>
+        <ul>
+          <li>1 firm, 1 location, 1 user</li>
+          <li>Retail billing &amp; inventory</li>
+          <li>Basic GST reports</li>
+          <li>Email support</li>
+        </ul>
+        <a href="contact.html" class="btn btn-ghost">Start free trial</a>
+      </div>
+      <div class="plan featured reveal">
+        <h3>Business</h3>
+        <div class="amt">₹999<small>/mo</small></div>
+        <div class="who">Growing pharmacy or retail store</div>
+        <ul>
+          <li>1 firm, 1 location, 5 users</li>
+          <li>Retail + wholesale billing</li>
+          <li>Full accounting &amp; GST returns</li>
+          <li>Business + Customer mobile apps</li>
+          <li>UPI collection &amp; auto reconciliation</li>
+          <li>Priority 24-hour support</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Start free trial</a>
+      </div>
+      <div class="plan reveal">
+        <h3>Multi-firm / Multi-store</h3>
+        <div class="amt">₹1,999<small>/mo</small></div>
+        <div class="who">Distributors &amp; multi-location owners</div>
+        <ul>
+          <li>Multiple firms &amp; locations</li>
+          <li>Consolidated dashboards &amp; group GST</li>
+          <li>Stock transfers &amp; branch roles</li>
+          <li>All integrations included</li>
+          <li>Dedicated onboarding &amp; custom features</li>
+        </ul>
+        <a href="contact.html" class="btn btn-ghost">Talk to sales</a>
+      </div>
+    </div>
+    <p class="price-note">Need something specific? We tailor plans and features to your business — just ask.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, answered</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Can I bill more than one firm from a single account?</summary><p>Yes. Ryse is multi-firm — add as many GST firms as you need and switch firm, invoice series and place of supply while billing, without logging out.</p></details>
+      <details><summary>Does it handle both retail counter and wholesale?</summary><p>Yes. The same product does fast counter billing with batch and expiry, and B2B billing with rate slabs, credit terms and dispatch details.</p></details>
+      <details><summary>How does auto reconciliation work?</summary><p>You connect your bank statement and payment/UPI feeds. Ryse matches each credit and payout to the corresponding entry in your books automatically and flags anything that doesn't match for a quick review.</p></details>
+      <details><summary>Is there a mobile app?</summary><p>Two — "Ryse for Business" for owners and staff, and "Ryse for Customers" so your customers can see bills, pay their khata and reorder. Both stay in sync with the web app.</p></details>
+      <details><summary>Can you add a feature my business needs?</summary><p>Yes. Tell us the workflow and we build it into your plan. A large part of Ryse exists because customers asked for it.</p></details>
+      <details><summary>What is your support promise?</summary><p>We aim to resolve every issue you raise within 24 hours, and you can reach a real person on phone, WhatsApp or email.</p></details>
+      <details><summary>Where is my data stored?</summary><p>On Microsoft Azure infrastructure in India, over HTTPS, with regular backups. See our <a href="privacy.html">Privacy Policy</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="section cta-band center">
+  <div class="container reveal">
+    <h2>Ready to see Ryse on your own data?</h2>
+    <p>Book a 20-minute demo. We'll set up your firm, import a sample and show you the counter.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a href="contact.html" class="btn btn-primary btn-lg">Book a demo</a>
+      <a href="tel:+919838483048" class="btn btn-ghost btn-lg">Call +91 98384 83048</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
       <div>
-        <h4>Ryse</h4>
+        <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+        <p class="blurb">Billing, inventory and accounting for pharmacies, retail stores and
+          distributors. Made in Varanasi, India.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#apps">Mobile apps</a>
+        <a href="#pricing">Pricing</a>
+        <a href="https://app.myryse.in">Sign in</a>
+      </div>
+      <div>
+        <h4>Company</h4>
         <a href="about.html">About Us</a>
         <a href="contact.html">Contact Us</a>
-        <a href="#pricing">Pricing</a>
-      </div>
-      <div>
-        <h4>Legal</h4>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="refund.html">Refund &amp; Cancellation Policy</a>
+        <a href="refund.html">Refund &amp; Cancellation</a>
       </div>
       <div>
         <h4>Contact</h4>
+        <a href="tel:+919838483048">+91 98384 83048</a>
+        <a href="tel:+919919483048">+91 99194 83048</a>
         <a href="mailto:support@myryse.in">support@myryse.in</a>
-        <a href="tel:+910000000000">+91 00000 00000</a>
+        <a style="cursor:default">Lahurabir, Varanasi,<br>Uttar Pradesh 221001, India</a>
       </div>
     </div>
-    <div class="fine">© <span id="yr"></span> Ryse. All rights reserved.</div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Ryse. All rights reserved.</span>
+      <span>Lahurabir, Varanasi, Uttar Pradesh 221001 · support@myryse.in</span>
+    </div>
   </div>
 </footer>
-<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  document.querySelectorAll('#nav a').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('nav').classList.remove('open'); });
+  });
+</script>
 </body>
 </html>

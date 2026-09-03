@@ -4,54 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact Us — Ryse</title>
+<meta name="description" content="Contact Ryse — phone, email and office address in Varanasi. Support issues resolved within 24 hours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site">
+
+<header class="site-header">
   <div class="container">
-    <div class="logo"><a href="index.html" style="color:inherit">Ry<span>se</span></a></div>
-    <nav>
+    <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav class="nav" id="nav">
       <a href="index.html#features">Features</a>
+      <a href="index.html#apps">Mobile apps</a>
+      <a href="index.html#why">Why Ryse</a>
       <a href="index.html#pricing">Pricing</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
+    <div class="nav-cta">
+      <a href="https://app.myryse.in" class="btn btn-ghost">Sign in</a>
+      <a href="contact.html" class="btn btn-primary">Book a demo</a>
+    </div>
   </div>
 </header>
 
-<main class="container legal">
+<main class="legal-wrap">
   <h1>Contact Us</h1>
-  <p class="updated">We usually respond within one business day.</p>
+  <p class="updated">We aim to resolve every issue within 24 hours.</p>
 
   <h2>Reach us</h2>
   <p>
+    <strong>Phone / WhatsApp:</strong>
+    <a href="tel:+919838483048">+91 98384 83048</a>,
+    <a href="tel:+919919483048">+91 99194 83048</a> <br>
     <strong>Email:</strong> <a href="mailto:support@myryse.in">support@myryse.in</a> <br>
-    <strong>Phone / WhatsApp:</strong> +91 [phone number] <br>
-    <strong>Support hours:</strong> Monday to Saturday, 10:00 AM – 7:00 PM IST
+    <strong>Support hours:</strong> Monday to Saturday, 10:00 AM – 8:00 PM IST
   </p>
 
-  <h2>Registered office</h2>
+  <h2>Office address</h2>
   <p>
-    [Registered business name] <br>
-    [Address line 1] <br>
-    [Address line 2] <br>
-    [City], [State] – [PIN] <br>
+    Ryse <br>
+    Lahurabir <br>
+    Varanasi, Uttar Pradesh – 221001 <br>
     India
   </p>
 
-  <h2>Business / partnership enquiries</h2>
+  <h2>Sales &amp; demos</h2>
+  <p>Want to see Ryse on your own data? Call or WhatsApp us, or email
+     <a href="mailto:support@myryse.in">support@myryse.in</a> with your shop name and city
+     and we will set up a demo firm for you.</p>
+
+  <h2>Partnerships</h2>
   <p>Write to <a href="mailto:support@myryse.in">support@myryse.in</a> with the subject
-     line "Partnership" and we will get back to you.</p>
+     "Partnership".</p>
 </main>
 
-<footer class="site">
+<footer class="site-footer">
   <div class="container">
-    <div class="cols">
-      <div><h4>Ryse</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="index.html#pricing">Pricing</a></div>
-      <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="refund.html">Refund &amp; Cancellation Policy</a></div>
-      <div><h4>Contact</h4><a href="mailto:support@myryse.in">support@myryse.in</a><a href="tel:+910000000000">+91 00000 00000</a></div>
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+        <p class="blurb">Billing, inventory and accounting for pharmacies, retail stores and
+          distributors. Made in Varanasi, India.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#apps">Mobile apps</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="https://app.myryse.in">Sign in</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="refund.html">Refund &amp; Cancellation</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+919838483048">+91 98384 83048</a>
+        <a href="tel:+919919483048">+91 99194 83048</a>
+        <a href="mailto:support@myryse.in">support@myryse.in</a>
+        <a style="cursor:default">Lahurabir, Varanasi,<br>Uttar Pradesh 221001, India</a>
+      </div>
     </div>
-    <div class="fine">© <span id="yr"></span> Ryse. All rights reserved.</div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Ryse. All rights reserved.</span>
+      <span>Lahurabir, Varanasi, Uttar Pradesh 221001 · support@myryse.in</span>
+    </div>
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>

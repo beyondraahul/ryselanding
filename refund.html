@@ -4,32 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Refund &amp; Cancellation Policy — Ryse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site">
+
+<header class="site-header">
   <div class="container">
-    <div class="logo"><a href="index.html" style="color:inherit">Ry<span>se</span></a></div>
-    <nav>
+    <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav class="nav" id="nav">
       <a href="index.html#features">Features</a>
+      <a href="index.html#apps">Mobile apps</a>
+      <a href="index.html#why">Why Ryse</a>
       <a href="index.html#pricing">Pricing</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
+    <div class="nav-cta">
+      <a href="https://app.myryse.in" class="btn btn-ghost">Sign in</a>
+      <a href="contact.html" class="btn btn-primary">Book a demo</a>
+    </div>
   </div>
 </header>
 
-<main class="container legal">
+<main class="legal-wrap">
   <h1>Refund &amp; Cancellation Policy</h1>
-  <p class="updated">Last updated: 3 September 2026</p>
+  <p class="updated">Last updated: 4 September 2026</p>
 
   <p>This policy explains how subscription cancellations and refunds work for the Ryse
-     Service operated by [Registered business name].</p>
+     Service operated by Ryse, Lahurabir, Varanasi, Uttar Pradesh 221001, India.</p>
 
   <h2>1. Subscription cancellation</h2>
   <ul>
     <li>You can cancel your subscription at any time from your account settings or by emailing <a href="mailto:support@myryse.in">support@myryse.in</a>.</li>
-    <li>On cancellation, your plan remains active until the end of the current billing period. It will not renew after that.</li>
+    <li>On cancellation, your plan stays active until the end of the current billing period and does not renew after that.</li>
     <li>Your data remains available for export for 30 days after the paid period ends.</li>
   </ul>
 
@@ -37,7 +48,7 @@
   <ul>
     <li><strong>Monthly plans:</strong> payments are non-refundable once the billing period has started.</li>
     <li><strong>Annual plans:</strong> if you cancel within 7 days of the initial purchase and have not made significant use of the Service, you may request a full refund. After 7 days, annual plans are non-refundable, but you keep access until the end of the term.</li>
-    <li><strong>Duplicate or failed charges:</strong> any amount charged in error or debited without service being provided will be refunded in full.</li>
+    <li><strong>Duplicate or failed charges:</strong> any amount charged in error, or debited without the corresponding service being provided, is refunded in full.</li>
   </ul>
 
   <h2>3. How to request a refund</h2>
@@ -47,24 +58,52 @@
 
   <h2>4. Refund processing time</h2>
   <p>Approved refunds are processed to the original payment method through our payment
-     gateway. It typically takes 5–7 business days for the amount to reflect in your
-     account, depending on your bank or card issuer.</p>
+     gateway. It typically takes 5–7 business days for the amount to reflect, depending
+     on your bank or card issuer.</p>
 
   <h2>5. Contact</h2>
   <p>
-    [Registered business name] · [Registered address, City, State, PIN], India <br>
-    Email: <a href="mailto:support@myryse.in">support@myryse.in</a> · Phone: +91 [phone number]
+    Ryse · Lahurabir, Varanasi, Uttar Pradesh 221001, India <br>
+    Email: <a href="mailto:support@myryse.in">support@myryse.in</a> ·
+    Phone: +91 98384 83048, +91 99194 83048
   </p>
 </main>
 
-<footer class="site">
+<footer class="site-footer">
   <div class="container">
-    <div class="cols">
-      <div><h4>Ryse</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="index.html#pricing">Pricing</a></div>
-      <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="refund.html">Refund &amp; Cancellation Policy</a></div>
-      <div><h4>Contact</h4><a href="mailto:support@myryse.in">support@myryse.in</a><a href="tel:+910000000000">+91 00000 00000</a></div>
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+        <p class="blurb">Billing, inventory and accounting for pharmacies, retail stores and
+          distributors. Made in Varanasi, India.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#apps">Mobile apps</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="https://app.myryse.in">Sign in</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="refund.html">Refund &amp; Cancellation</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+919838483048">+91 98384 83048</a>
+        <a href="tel:+919919483048">+91 99194 83048</a>
+        <a href="mailto:support@myryse.in">support@myryse.in</a>
+        <a style="cursor:default">Lahurabir, Varanasi,<br>Uttar Pradesh 221001, India</a>
+      </div>
     </div>
-    <div class="fine">© <span id="yr"></span> Ryse. All rights reserved.</div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Ryse. All rights reserved.</span>
+      <span>Lahurabir, Varanasi, Uttar Pradesh 221001 · support@myryse.in</span>
+    </div>
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>

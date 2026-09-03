@@ -4,36 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Ryse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site">
+
+<header class="site-header">
   <div class="container">
-    <div class="logo"><a href="index.html" style="color:inherit">Ry<span>se</span></a></div>
-    <nav>
+    <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav class="nav" id="nav">
       <a href="index.html#features">Features</a>
+      <a href="index.html#apps">Mobile apps</a>
+      <a href="index.html#why">Why Ryse</a>
       <a href="index.html#pricing">Pricing</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
+    <div class="nav-cta">
+      <a href="https://app.myryse.in" class="btn btn-ghost">Sign in</a>
+      <a href="contact.html" class="btn btn-primary">Book a demo</a>
+    </div>
   </div>
 </header>
 
-<main class="container legal">
+<main class="legal-wrap">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 3 September 2026</p>
+  <p class="updated">Last updated: 4 September 2026</p>
 
-  <p>This Privacy Policy explains how [Registered business name] ("Ryse", "we", "us")
-     collects, uses and protects information when you use the Ryse website
-     (myryse.in) and the Ryse application (app.myryse.in and the Ryse mobile app),
-     together the "Service".</p>
+  <p>This Privacy Policy explains how Ryse ("Ryse", "we", "us"), with its office at
+     Lahurabir, Varanasi, Uttar Pradesh 221001, India, collects, uses and protects
+     information when you use the Ryse website (myryse.in) and the Ryse application
+     (app.myryse.in and the Ryse mobile apps), together the "Service".</p>
 
   <h2>1. Information we collect</h2>
   <ul>
     <li><strong>Account information:</strong> name, business name, email address, phone number and password.</li>
     <li><strong>Business data you enter:</strong> products, inventory, invoices, customers, suppliers and accounting records.</li>
-    <li><strong>Payment information:</strong> when you pay for a subscription, payment is processed by our payment gateway partner. We do not store card numbers or bank credentials on our servers.</li>
-    <li><strong>Usage and device data:</strong> log data, IP address, browser type and actions taken in the app, used for security and to improve the Service.</li>
+    <li><strong>Payment information:</strong> subscription payments are processed by our payment gateway partner. We do not store card numbers or bank credentials on our servers.</li>
+    <li><strong>Bank / UPI reconciliation data:</strong> where you enable reconciliation, transaction statements you connect or upload, used only to match entries in your books.</li>
+    <li><strong>Usage and device data:</strong> log data, IP address, browser/device type and in-app actions, used for security and to improve the Service.</li>
   </ul>
 
   <h2>2. How we use information</h2>
@@ -41,7 +53,7 @@
     <li>To provide, operate and maintain the Service and your account.</li>
     <li>To process subscription payments and send invoices and receipts.</li>
     <li>To provide customer support and respond to your requests.</li>
-    <li>To send important service notices, and (where permitted) product updates.</li>
+    <li>To send service notices and, where permitted, product updates.</li>
     <li>To detect, prevent and address fraud, abuse and technical issues.</li>
   </ul>
 
@@ -53,49 +65,75 @@
   </ul>
 
   <h2>4. Data retention</h2>
-  <p>We retain your account and business data for as long as your account is active
-     and for a reasonable period afterwards to meet legal, tax and accounting
-     requirements. You may request deletion as described below.</p>
+  <p>We retain your account and business data for as long as your account is active and
+     for a reasonable period afterwards to meet legal, tax and accounting requirements.
+     You may request deletion as described below.</p>
 
   <h2>5. Security</h2>
   <p>Data is transmitted over HTTPS and stored on managed cloud infrastructure with
-     access controls and regular backups. No method of transmission or storage is
-     100% secure, but we work to protect your information using industry-standard
-     practices.</p>
+     access controls and regular backups. No method of transmission or storage is 100%
+     secure, but we work to protect your information using industry-standard practices.</p>
 
   <h2>6. Your rights</h2>
-  <p>You may access, correct or request deletion of your personal data, or ask for a
-     copy of your business data, by emailing
-     <a href="mailto:support@myryse.in">support@myryse.in</a>. We will respond within
-     a reasonable time.</p>
+  <p>You may access, correct or request deletion of your personal data, or ask for a copy
+     of your business data, by emailing <a href="mailto:support@myryse.in">support@myryse.in</a>.
+     We will respond within a reasonable time.</p>
 
   <h2>7. Cookies</h2>
-  <p>We use essential cookies to keep you signed in and to remember preferences. We
-     do not use third-party advertising cookies.</p>
+  <p>We use essential cookies to keep you signed in and to remember preferences. We do not
+     use third-party advertising cookies.</p>
 
   <h2>8. Children</h2>
   <p>The Service is intended for businesses and is not directed to individuals under 18.</p>
 
   <h2>9. Changes to this policy</h2>
-  <p>We may update this policy from time to time. The updated version will be posted
-     on this page with a revised "Last updated" date.</p>
+  <p>We may update this policy from time to time. The updated version will be posted on
+     this page with a revised "Last updated" date.</p>
 
   <h2>10. Contact</h2>
   <p>
-    [Registered business name] <br>
-    [Registered address, City, State, PIN], India <br>
-    Email: <a href="mailto:support@myryse.in">support@myryse.in</a> · Phone: +91 [phone number]
+    Ryse <br>
+    Lahurabir, Varanasi, Uttar Pradesh 221001, India <br>
+    Email: <a href="mailto:support@myryse.in">support@myryse.in</a> ·
+    Phone: +91 98384 83048, +91 99194 83048
   </p>
 </main>
 
-<footer class="site">
+<footer class="site-footer">
   <div class="container">
-    <div class="cols">
-      <div><h4>Ryse</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="index.html#pricing">Pricing</a></div>
-      <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="refund.html">Refund &amp; Cancellation Policy</a></div>
-      <div><h4>Contact</h4><a href="mailto:support@myryse.in">support@myryse.in</a><a href="tel:+910000000000">+91 00000 00000</a></div>
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="dot"></span>Ryse</a>
+        <p class="blurb">Billing, inventory and accounting for pharmacies, retail stores and
+          distributors. Made in Varanasi, India.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#apps">Mobile apps</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="https://app.myryse.in">Sign in</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="refund.html">Refund &amp; Cancellation</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+919838483048">+91 98384 83048</a>
+        <a href="tel:+919919483048">+91 99194 83048</a>
+        <a href="mailto:support@myryse.in">support@myryse.in</a>
+        <a style="cursor:default">Lahurabir, Varanasi,<br>Uttar Pradesh 221001, India</a>
+      </div>
     </div>
-    <div class="fine">© <span id="yr"></span> Ryse. All rights reserved.</div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Ryse. All rights reserved.</span>
+      <span>Lahurabir, Varanasi, Uttar Pradesh 221001 · support@myryse.in</span>
+    </div>
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>

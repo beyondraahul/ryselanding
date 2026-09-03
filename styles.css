@@ -24,8 +24,8 @@
 
   --radius:16px;
   --radius-lg:22px;
-  --maxw:1440px;
-  --pad:clamp(20px,4.5vw,72px);
+  --maxw:100%;
+  --pad:clamp(20px,5vw,112px);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -139,6 +139,7 @@ img{max-width:100%}
 .grid{display:grid;gap:22px}
 .grid-3{grid-template-columns:repeat(3,1fr)}
 .grid-2{grid-template-columns:repeat(2,1fr)}
+@media (min-width:1400px){.grid-3{grid-template-columns:repeat(4,1fr)}}
 .card{
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;
   box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;position:relative;

@@ -1,0 +1,9 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": ["*.css", "*.js", "*.png", "*.jpg", "*.svg", "*.ico"]
+  },
+  "responseOverrides": {
+    "404": { "rewrite": "/index.html" }
+  }
+}

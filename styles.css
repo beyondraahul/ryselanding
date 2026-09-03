@@ -147,6 +147,8 @@ img{max-width:100%}
 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cdd6e4}
 .card .ico{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font-size:21px;background:var(--brand-soft);border:1px solid var(--line);margin-bottom:16px}
 .card h3{font-size:18px;margin-bottom:8px;font-weight:700}
+.card h3 .hl,h2 .hl{color:var(--brand)}
+.section.dark h2 .hl{color:#8fa9f5}
 .card p{color:var(--muted);font-size:14.5px}
 
 /* ---------- split ---------- */

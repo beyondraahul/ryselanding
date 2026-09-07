@@ -79,11 +79,12 @@ img{max-width:100%}
 /* ---------- header ---------- */
 .site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .site-header .container{display:flex;align-items:center;justify-content:space-between;height:72px}
-.brand{display:flex;align-items:center;gap:10px;font-family:"Sora",sans-serif;font-weight:800;font-size:20px;color:var(--ink);letter-spacing:-.02em}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}
 .brand:hover{text-decoration:none}
 .brand .mark{width:30px;height:30px;border-radius:8px;background:var(--brand);position:relative;flex:0 0 auto}
 .brand .mark::after{content:"";position:absolute;inset:7px;border-radius:3px;background:#fff;opacity:.95;clip-path:polygon(0 0,100% 0,100% 55%,45% 55%,45% 100%,0 100%)}
-.brand small{font-weight:500;color:var(--muted);font-family:"Inter",sans-serif;font-size:12px;letter-spacing:0}
+.brand-name{font-family:"Sora",sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.brand-sub{font-family:"Inter",sans-serif;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0;margin-left:5px}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a{color:var(--ink-soft);font-size:14.5px;font-weight:500}
 .nav a:hover{color:var(--ink);text-decoration:none}
@@ -227,7 +228,8 @@ img{max-width:100%}
 .site-footer .accent{height:3px;background:var(--brand)}
 .site-footer .container{padding-top:56px;padding-bottom:32px}
 .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.4fr;gap:44px}
-.site-footer .brand{color:#fff}
+.site-footer .brand{display:inline-flex;color:#fff;padding:0}
+.site-footer .brand-sub{color:#8b93c4}
 .site-footer h4{font-family:"Sora",sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:#7b88a6;margin-bottom:15px}
 .site-footer a{display:block;color:#aab3c9;font-size:14px;padding:5px 0}
 .site-footer a:hover{color:#fff}

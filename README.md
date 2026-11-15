@@ -14,8 +14,9 @@ Static HTML — deploys to Azure Static Web App from the `beyondraahul/ryselandi
 Shared: `styles.css`, `staticwebapp.config.json`
 
 ## Business details baked in
-- Name: Ryse
-- Address: Lahurabir, Varanasi, Uttar Pradesh 221001, India
+- Name: Ryse Technologies
+- Address: Siddharthpooram Phase 1, Gidhauli, Mughalsarai, Chandauli, Uttar Pradesh 232101, India
+- Udyam Registration No.: UDYAM-UP-19-0047002
 - Phone: +91 98384 83048, +91 99194 83048
 - Email: support@myryse.in
 

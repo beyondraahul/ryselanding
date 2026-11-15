@@ -1,9 +1,28 @@
 {
+  "routes": [
+    { "route": "/about", "rewrite": "/about.html" },
+    { "route": "/contact", "rewrite": "/contact.html" },
+    { "route": "/privacy", "rewrite": "/privacy.html" },
+    { "route": "/privacy-policy", "rewrite": "/privacy.html" },
+    { "route": "/terms", "rewrite": "/terms.html" },
+    { "route": "/terms-and-conditions", "rewrite": "/terms.html" },
+    { "route": "/refund", "rewrite": "/refund.html" },
+    { "route": "/refund-policy", "rewrite": "/refund.html" },
+    { "route": "/cancellation-and-refund", "rewrite": "/refund.html" },
+    { "route": "/shipping", "rewrite": "/shipping.html" },
+    { "route": "/shipping-policy", "rewrite": "/shipping.html" },
+    { "route": "/shipping-and-delivery", "rewrite": "/shipping.html" },
+    { "route": "/pricing", "redirect": "/#pricing", "statusCode": 301 }
+  ],
   "navigationFallback": {
     "rewrite": "/index.html",
-    "exclude": ["*.css", "*.js", "*.png", "*.jpg", "*.svg", "*.ico"]
+    "exclude": ["*.css", "*.js", "*.png", "*.jpg", "*.svg", "*.ico", "*.html"]
   },
-  "responseOverrides": {
-    "404": { "rewrite": "/index.html" }
+  "globalHeaders": {
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
   }
 }

@@ -3,247 +3,659 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ryse — Billing, Inventory &amp; Accounting for Pharmacy, Retail &amp; Wholesale</title>
-<meta name="description" content="Ryse is an all-in-one billing, inventory and accounting platform for pharmacies, retail stores and distributors — multi-firm, multi-location, mobile apps, auto bank reconciliation and 24-hour support.">
+<title>Ryse ERP | Billing, Inventory, GST &amp; Accounting for Pharmacy, Retail &amp; Wholesale</title>
+<meta name="description" content="Ryse is an all-in-one ERP for pharmacies, retail stores and distributors in India: multi-firm billing, batch-wise inventory, GST returns, accounting, auto bank reconciliation and mobile apps.">
+<link rel="canonical" href="https://myryse.in/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#06070b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ryse">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://myryse.in/">
+<meta property="og:title" content="Ryse ERP | Billing, Inventory, GST &amp; Accounting for Pharmacy, Retail &amp; Wholesale">
+<meta property="og:description" content="Ryse is an all-in-one ERP for pharmacies, retail stores and distributors in India: multi-firm billing, batch-wise inventory, GST returns, accounting, auto bank reconciliation and mobile apps.">
+<meta property="og:image" content="https://myryse.in/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://myryse.in/#org",
+      "name": "Ryse Technologies",
+      "alternateName": "Ryse",
+      "url": "https://myryse.in/",
+      "email": "support@myryse.in",
+      "telephone": "+91-9838483048",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Siddharthpooram Phase 1, Gidhauli",
+        "addressLocality": "Mughalsarai",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "232101",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Ryse",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Android, iOS",
+      "url": "https://myryse.in/",
+      "description": "Billing, inventory and accounting software for pharmacies, retail stores and distributors in India, with GST returns, multi-firm and multi-location support.",
+      "publisher": { "@id": "https://myryse.in/#org" },
+      "offers": [
+        { "@type": "Offer", "name": "Starter", "price": "499", "priceCurrency": "INR" },
+        { "@type": "Offer", "name": "Business", "price": "999", "priceCurrency": "INR" },
+        { "@type": "Offer", "name": "Multi-firm / Multi-store", "price": "1999", "priceCurrency": "INR" }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='5' width='9' height='14' rx='1.5' fill='%234f46e5' fill-opacity='0.95'/%3E%3Crect x='13' y='3' width='9' height='16' rx='1.5' fill='%234f46e5' fill-opacity='0.65'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%2345c8ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='3' y='5' width='9' height='14' rx='2' fill='url(%23g)'/%3E%3Crect x='13' y='3' width='9' height='16' rx='2' fill='url(%23g)' fill-opacity='.6'/%3E%3C/svg%3E">
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#45c8ff"/></linearGradient></defs>
+  <symbol id="logo" viewBox="0 0 24 24"><rect x="3" y="5" width="9" height="14" rx="2" fill="url(#lg)"/><rect x="13" y="3" width="9" height="16" rx="2" fill="url(#lg)" fill-opacity=".6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M8 8h6M8 12h6"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 14l2 2 4-4"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24"><path d="M10.5 20.5a5 5 0 0 1-7-7l6-6a5 5 0 0 1 7 7z"/><path d="M8.5 8.5l7 7"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.5a4 4 0 0 1-.5 9.5z"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11.5l2-8H6.2"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10"/><path d="M3 4h18l-1 6H4z"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="15" r="1.2"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v6M15 2v6"/><path d="M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v4"/></symbol>
+  <symbol id="i-sync" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/></symbol>
+  <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol>
+</svg>
 
-<header class="site-header">
-  <div class="container">
-    <a href="index.html" class="brand"><span class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="9" height="14" rx="1.5" fill="currentColor" fill-opacity="0.95"/><rect x="13" y="3" width="9" height="16" rx="1.5" fill="currentColor" fill-opacity="0.65"/></svg></span>Ryse</a>
-    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#features">Features</a>
-      <a href="#apps">Mobile apps</a>
-      <a href="#why">Why Ryse</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-    <div class="nav-cta">
-      <a href="https://app.myryse.in/login" class="btn btn-ghost">Sign in</a>
-      <a href="contact.html" class="btn btn-primary">Book a demo</a>
+<div class="announce">Ryse ERP for pharmacies, retailers &amp; distributors. <a href="contact.html">Book a free demo <svg class="i" style="width:14px;height:14px"><use href="#i-arrow"/></svg></a></div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Ryse home"><svg><use href="#logo"/></svg>Ryse</a>
+    <ul class="menu" id="menu">
+      <li class="has-dd">
+        <button type="button" aria-expanded="false">Product <svg class="i chev"><use href="#i-chev"/></svg></button>
+        <div class="dd">
+          <a href="index.html#modules"><span class="di"><svg class="i"><use href="#i-receipt"/></svg></span><div><b>Billing &amp; invoicing</b><span>Retail counter and B2B invoices</span></div></a>
+          <a href="index.html#modules"><span class="di"><svg class="i"><use href="#i-box"/></svg></span><div><b>Inventory</b><span>Batch, expiry and branch-wise stock</span></div></a>
+          <a href="index.html#modules"><span class="di"><svg class="i"><use href="#i-book"/></svg></span><div><b>Accounting</b><span>Ledgers, P&amp;L and balance sheet</span></div></a>
+          <a href="index.html#modules"><span class="di"><svg class="i"><use href="#i-file"/></svg></span><div><b>GST returns</b><span>GSTR-1 and GSTR-3B ready</span></div></a>
+          <a href="index.html#modules"><span class="di"><svg class="i"><use href="#i-bank"/></svg></span><div><b>Banking &amp; UPI</b><span>Automatic reconciliation</span></div></a>
+          <a href="index.html#apps"><span class="di"><svg class="i"><use href="#i-phone"/></svg></span><div><b>Mobile apps</b><span>Business and customer apps</span></div></a>
+        </div>
+      </li>
+      <li class="has-dd">
+        <button type="button" aria-expanded="false">Solutions <svg class="i chev"><use href="#i-chev"/></svg></button>
+        <div class="dd single">
+          <a href="pharmacy.html"><span class="di"><svg class="i"><use href="#i-pill"/></svg></span><div><b>Pharmacy</b><span>Chemists and medical stores</span></div></a>
+          <a href="retail.html"><span class="di"><svg class="i"><use href="#i-bag"/></svg></span><div><b>Retail</b><span>Shops and multi-store chains</span></div></a>
+          <a href="wholesale.html"><span class="di"><svg class="i"><use href="#i-truck"/></svg></span><div><b>Wholesale &amp; distribution</b><span>Distributors and stockists</span></div></a>
+        </div>
+      </li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li class="has-dd">
+        <button type="button" aria-expanded="false">Company <svg class="i chev"><use href="#i-chev"/></svg></button>
+        <div class="dd single">
+          <a href="about.html"><span class="di"><svg class="i"><use href="#i-spark"/></svg></span><div><b>About Ryse</b><span>Who we are and how we work</span></div></a>
+          <a href="index.html#security"><span class="di"><svg class="i"><use href="#i-shield"/></svg></span><div><b>Security</b><span>How your data is protected</span></div></a>
+          <a href="contact.html"><span class="di"><svg class="i"><use href="#i-chat"/></svg></span><div><b>Contact</b><span>Sales, support and partnerships</span></div></a>
+        </div>
+      </li>
+      <li class="m-only"><a href="https://app.myryse.in/login">Sign in</a></li>
+    </ul>
+    <div class="hdr-cta">
+      <a href="https://app.myryse.in/login" class="signin">Sign in</a>
+      <a href="contact.html" class="btn btn-white">Book a demo</a>
     </div>
+    <button class="burger" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </header>
 
-<!-- HERO -->
+<main>
+
+<!-- ================= HERO ================= -->
 <section class="hero">
-  <div class="container">
-    <div class="reveal">
-      <span class="eyebrow">Made in Varanasi · Built for Indian businesses</span>
-      <h1>One platform to bill, stock and account your whole business.</h1>
-      <p class="lead">Ryse runs counter and wholesale billing, inventory, GST and accounts for
-        pharmacies, retail shops and distributors — across multiple firms and locations,
-        on desktop and mobile, with bank reconciliation that matches itself.</p>
-      <div class="cta-row">
-        <a href="#pricing" class="btn btn-primary btn-lg">See pricing</a>
-        <a href="contact.html" class="btn btn-ghost btn-lg">Talk to our team</a>
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="rv"><span class="pill"><b>RYSE ERP</b>Billing · Inventory · GST · Accounting</span></div>
+      <h1 class="rv d1"><span class="fade-text">Run your whole business</span><br><span class="grad-text">on one ERP.</span></h1>
+      <p class="lede rv d2">Counter and wholesale billing, batch-wise inventory, GST returns and real-time accounting for pharmacies, retailers and distributors, across every firm and branch, on desktop and mobile.</p>
+      <div class="hero-cta rv d3">
+        <a href="contact.html" class="btn btn-white btn-lg">Book a free demo <svg class="i arrow"><use href="#i-arrow"/></svg></a>
+        <a href="pricing.html" class="btn btn-line btn-lg">View pricing</a>
       </div>
-      <div class="pill-row">
-        <span class="pill">Multi-firm billing</span>
-        <span class="pill">Retail + Wholesale</span>
-        <span class="pill">Auto reconciliation</span>
-        <span class="pill">Multi-location</span>
-        <span class="pill">24-hour support</span>
+      <div class="hero-meta rv d3">
+        <span><svg class="i"><use href="#i-check"/></svg>Free trial</span>
+        <span><svg class="i"><use href="#i-check"/></svg>Data migration help</span>
+        <span><svg class="i"><use href="#i-check"/></svg>Issues resolved within 24 hours</span>
       </div>
-      <div class="trust">Support that <b>resolves your issue within 24 hours</b> — every time.</div>
     </div>
 
-    <div class="reveal">
-      <div class="hero-card">
-        <div class="hc-top">
-          <span class="hc-title">Tax Invoice · Ryse</span>
-          <span class="hc-badge">Paid · UPI</span>
+    <div class="stage">
+      <div class="stage-inner">
+        <div class="frame">
+          <div class="ui">
+            <div class="ui-top">
+              <div class="ui-dots"><i></i><i></i><i></i></div>
+              <div class="ui-crumb">Sales / <b>New invoice</b></div>
+              <div class="ui-search"><svg class="i"><use href="#i-search"/></svg>Search items, parties, bills…</div>
+              <div class="ui-av">RK</div>
+            </div>
+            <div class="ui-body">
+              <aside class="ui-side">
+                <div class="ui-firm"><i></i><div><b>Lahurabir Medical</b><span>Main branch · FY 26-27</span></div></div>
+                <nav class="ui-nav">
+                  <a><svg class="i"><use href="#i-home"/></svg>Dashboard</a>
+                  <a class="on"><svg class="i"><use href="#i-receipt"/></svg>Sales</a>
+                  <a><svg class="i"><use href="#i-cart"/></svg>Purchases</a>
+                  <a><svg class="i"><use href="#i-box"/></svg>Inventory</a>
+                  <a><svg class="i"><use href="#i-users"/></svg>Parties &amp; credit</a>
+                  <div class="grp">Finance</div>
+                  <a><svg class="i"><use href="#i-book"/></svg>Accounts</a>
+                  <a><svg class="i"><use href="#i-bank"/></svg>Banking</a>
+                  <a><svg class="i"><use href="#i-file"/></svg>GST returns</a>
+                  <a><svg class="i"><use href="#i-chart"/></svg>Reports</a>
+                </nav>
+              </aside>
+              <div class="ui-main">
+                <div class="ui-h">
+                  <h6>Tax invoice<small>INV/26-27/02291 · Retail counter</small></h6>
+                  <div class="ui-btns"><span class="ui-btn"><svg class="i" style="width:14px;height:14px"><use href="#i-print"/></svg>Print</span><span class="ui-btn p">Save invoice</span></div>
+                </div>
+                <div class="inv">
+                  <div class="box">
+                    <div class="fields">
+                      <div class="field"><span>Customer</span><b>Walk-in customer</b></div>
+                      <div class="field"><span>Firm</span><b>Lahurabir Medical</b></div>
+                      <div class="field"><span>Place of supply</span><b>Uttar Pradesh (09)</b></div>
+                    </div>
+                    <table class="t">
+                      <thead><tr><th>Item</th><th class="hide-s">Batch</th><th>Expiry</th><th class="r">Qty</th><th class="r hide-s">Rate</th><th class="r">Amount</th></tr></thead>
+                      <tbody>
+                        <tr><td class="name">Paracetamol 650 Tab</td><td class="hide-s num">PCM2411</td><td class="num">09/27</td><td class="r num">2</td><td class="r num hide-s">30.50</td><td class="r num">61.00</td></tr>
+                        <tr><td class="name">Amoxicillin 500 Cap</td><td class="hide-s num">AMX0925</td><td class="num">03/27</td><td class="r num">1</td><td class="r num hide-s">112.00</td><td class="r num">112.00</td></tr>
+                        <tr><td class="name">Cough Syrup 100ml</td><td class="hide-s num">CS1182</td><td><span class="tg warn">11/26</span></td><td class="r num">1</td><td class="r num hide-s">98.00</td><td class="r num">98.00</td></tr>
+                        <tr><td class="name">Vitamin D3 60K</td><td class="hide-s num">VD6031</td><td class="num">08/27</td><td class="r num">4</td><td class="r num hide-s">42.00</td><td class="r num">168.00</td></tr>
+                        <tr><td class="name">ORS Sachet</td><td class="hide-s num">ORS077</td><td class="num">10/27</td><td class="r num">5</td><td class="r num hide-s">21.00</td><td class="r num">105.00</td></tr>
+                        <tr class="typing"><td colspan="6">Type item name or code<span class="caret"></span></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="box sum">
+                    <div class="ln"><span>Subtotal (5 items)</span><b>544.00</b></div>
+                    <div class="ln"><span>Discount 5%</span><b>−27.20</b></div>
+                    <div class="ln"><span>Taxable value</span><b>461.43</b></div>
+                    <div class="ln"><span>CGST 6%</span><b>27.69</b></div>
+                    <div class="ln"><span>SGST 6%</span><b>27.68</b></div>
+                    <div class="ln"><span>Round off</span><b>+0.20</b></div>
+                    <div class="tot"><span>Total</span><b>₹517.00</b></div>
+                    <div class="pay"><span>Cash</span><span class="on">UPI</span><span>Card</span><span>Credit</span></div>
+                    <span class="ui-btn p full">Save &amp; print</span>
+                    <div class="upi"><svg class="i"><use href="#i-check"/></svg>UPI ₹517 received · posted to ledger</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="hc-line"><span>Paracetamol 500 · B/EXP 09-27</span><b>₹24.00</b></div>
-        <div class="hc-line"><span>Amoxycillin 250 · strip</span><b>₹86.50</b></div>
-        <div class="hc-line"><span>Cough syrup 100ml</span><b>₹112.00</b></div>
-        <div class="hc-line"><span>GST (12%)</span><b>₹26.70</b></div>
-        <div class="hc-total"><span>Total</span><span>₹249.20</span></div>
-        <div class="hc-chips">
-          <div class="hc-chip"><b>3.2s</b><span>bill time</span></div>
-          <div class="hc-chip"><b>Auto</b><span>stock updated</span></div>
-          <div class="hc-chip"><b>Synced</b><span>to accounts</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MADE FOR ================= -->
+<section class="made-for">
+  <div class="wrap">
+    <p class="rv">Purpose-built for</p>
+    <div class="seg-row rv d1">
+      <a class="seg" href="pharmacy.html"><svg class="i"><use href="#i-pill"/></svg>Pharmacies</a>
+      <a class="seg" href="retail.html"><svg class="i"><use href="#i-bag"/></svg>Retail stores</a>
+      <a class="seg" href="wholesale.html"><svg class="i"><use href="#i-truck"/></svg>Distributors</a>
+      <a class="seg" href="wholesale.html"><svg class="i"><use href="#i-layers"/></svg>Multi-store chains</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<section class="strip">
+  <div class="wrap">
+    <div class="strip-item rv"><b>Multi-firm</b><span>Bill many GST firms from one login</span></div>
+    <div class="strip-item rv d1"><b>Retail + B2B</b><span>Counter and wholesale in one system</span></div>
+    <div class="strip-item rv d2"><b>&lt; 24 hrs</b><span>Support resolution promise</span></div>
+    <div class="strip-item rv d3"><b>Web + 2 apps</b><span>Owner app and customer app</span></div>
+  </div>
+</section>
+
+<!-- ================= MODULES ================= -->
+<section class="sec" id="modules">
+  <div class="wrap">
+    <div class="sec-head c rv">
+      <span class="kicker">The platform</span>
+      <h2 class="h2">Every module your business runs on. <span class="grad-text">Connected.</span></h2>
+      <p class="lede">A bill updates stock, ledgers, GST and bank the moment you save it. No re-entry, no month-end surprises.</p>
+    </div>
+
+    <div data-tabs class="rv">
+      <div class="tabs" role="tablist">
+        <button class="tab on" role="tab" aria-selected="true"><svg class="i"><use href="#i-receipt"/></svg>Billing</button>
+        <button class="tab" role="tab" aria-selected="false"><svg class="i"><use href="#i-box"/></svg>Inventory</button>
+        <button class="tab" role="tab" aria-selected="false"><svg class="i"><use href="#i-book"/></svg>Accounting</button>
+        <button class="tab" role="tab" aria-selected="false"><svg class="i"><use href="#i-file"/></svg>GST</button>
+        <button class="tab" role="tab" aria-selected="false"><svg class="i"><use href="#i-bank"/></svg>Banking</button>
+      </div>
+
+      <!-- Billing -->
+      <div class="tab-panel on" role="tabpanel">
+        <div>
+          <h3>Billing that keeps up with your counter</h3>
+          <p>Retail and wholesale invoicing in one screen, across every firm you run.</p>
+          <ul class="ticks">
+            <li>Multi-firm: switch firm, series and place of supply without logging out</li>
+            <li>Batch, expiry, loose-pack and rate-per-unit on every line</li>
+            <li>Cash, UPI, card and credit split on a single bill</li>
+            <li>B2B rate slabs, credit terms and dispatch details</li>
+          </ul>
+          <a href="contact.html" class="link-arrow">See it on your data <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="ui"><div class="ui-main">
+          <div class="ui-h"><h6>Today's invoices<small>All firms · 3 branches</small></h6><span class="ui-btn p">+ New</span></div>
+          <div class="box">
+            <table class="t">
+              <thead><tr><th>Invoice</th><th>Party</th><th class="hide-s">Mode</th><th class="r">Amount</th></tr></thead>
+              <tbody>
+                <tr><td class="num">INV-02291</td><td class="name">Walk-in</td><td class="hide-s"><span class="tg v">UPI</span></td><td class="r num">517.00</td></tr>
+                <tr><td class="num">WS-00418</td><td class="name">City Care Pharmacy</td><td class="hide-s"><span class="tg">Credit 30d</span></td><td class="r num">18,640.00</td></tr>
+                <tr><td class="num">INV-02290</td><td class="name">Walk-in</td><td class="hide-s"><span class="tg ok">Cash</span></td><td class="r num">86.00</td></tr>
+                <tr><td class="num">INV-02289</td><td class="name">R. Verma</td><td class="hide-s"><span class="tg warn">Credit</span></td><td class="r num">1,120.00</td></tr>
+                <tr><td class="num">WS-00417</td><td class="name">New Life Medicos</td><td class="hide-s"><span class="tg v">NEFT</span></td><td class="r num">42,300.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div></div>
+      </div>
+
+      <!-- Inventory -->
+      <div class="tab-panel" role="tabpanel">
+        <div>
+          <h3>Stock you can trust, down to the batch</h3>
+          <p>Live, batch-wise inventory for every branch, with expiry and short-stock alerts before they cost you.</p>
+          <ul class="ticks">
+            <li>Near-expiry and short-stock alerts</li>
+            <li>Purchase entry and one-tap returns to the supplier</li>
+            <li>Branch-wise stock with in-transit transfers</li>
+            <li>Stock value always in sync with your books</li>
+          </ul>
+          <a href="contact.html" class="link-arrow">See it on your data <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="ui"><div class="ui-main">
+          <div class="tiles t3">
+            <div class="tile"><span>Stock value</span><b>₹38.2L</b><em>3 branches</em></div>
+            <div class="tile"><span>Near expiry</span><b>14</b><em class="w">next 30 days</em></div>
+            <div class="tile"><span>Short stock</span><b>9</b><em class="w">reorder</em></div>
+          </div>
+          <div class="box">
+            <table class="t">
+              <thead><tr><th>Item</th><th class="hide-s">Batch</th><th class="r">Stock</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td class="name">Paracetamol 650 Tab</td><td class="hide-s num">PCM2411</td><td class="r num">1,240</td><td><span class="tg ok">Healthy</span></td></tr>
+                <tr><td class="name">Cough Syrup 100ml</td><td class="hide-s num">CS1182</td><td class="r num">36</td><td><span class="tg warn">Expires 11/26</span></td></tr>
+                <tr><td class="name">Insulin Pen 3ml</td><td class="hide-s num">INS0310</td><td class="r num">4</td><td><span class="tg bad">Short</span></td></tr>
+                <tr><td class="name">Vitamin D3 60K</td><td class="hide-s num">VD6031</td><td class="r num">310</td><td><span class="tg ok">Healthy</span></td></tr>
+                <tr><td class="name">Antacid Gel 200ml</td><td class="hide-s num">AG2207</td><td class="r num">18</td><td><span class="tg v">Return to supplier</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div></div>
+      </div>
+
+      <!-- Accounting -->
+      <div class="tab-panel" role="tabpanel">
+        <div>
+          <h3>Books that close themselves</h3>
+          <p>Every bill, purchase and payment posts to the ledger the moment it is saved.</p>
+          <ul class="ticks">
+            <li>Day book, cash &amp; bank, P&amp;L and balance sheet, always tallied</li>
+            <li>Customer and supplier ledgers with outstanding ageing</li>
+            <li>Auditor-ready exports whenever you need them</li>
+          </ul>
+          <a href="contact.html" class="link-arrow">See it on your data <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="ui"><div class="ui-main">
+          <div class="ui-h"><h6>Profit &amp; loss<small>This month · All firms</small></h6><span class="ui-btn">Export</span></div>
+          <div class="box">
+            <div class="bars" aria-hidden="true"><i style="height:42%"></i><i class="c" style="height:30%"></i><i style="height:55%"></i><i class="c" style="height:38%"></i><i style="height:61%"></i><i class="c" style="height:44%"></i><i style="height:70%"></i><i class="c" style="height:49%"></i><i style="height:78%"></i><i class="c" style="height:52%"></i><i style="height:92%"></i><i class="c" style="height:60%"></i></div>
+          </div>
+          <div class="box sum">
+            <div class="ln"><span>Revenue</span><b>₹48,62,400</b></div>
+            <div class="ln"><span>Cost of goods sold</span><b>₹37,10,900</b></div>
+            <div class="ln"><span>Gross profit</span><b>₹11,51,500</b></div>
+            <div class="ln"><span>Operating expenses</span><b>₹4,28,300</b></div>
+            <div class="tot"><span>Net profit</span><b>₹7,23,200</b></div>
+          </div>
+        </div></div>
+      </div>
+
+      <!-- GST -->
+      <div class="tab-panel" role="tabpanel">
+        <div>
+          <h3>GST returns, ready when you are</h3>
+          <p>Returns built from the same books you bill from, so they reconcile the first time.</p>
+          <ul class="ticks">
+            <li>GSTR-1 and GSTR-3B exports</li>
+            <li>Purchase register that matches your books</li>
+            <li>Group-level GST across firms on the multi-firm plan</li>
+          </ul>
+          <a href="contact.html" class="link-arrow">See it on your data <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="ui"><div class="ui-main">
+          <div class="ui-h"><h6>GSTR-1<small>Lahurabir Medical · this period</small></h6><span class="tg ok">Ready to export</span></div>
+          <div class="box">
+            <table class="t">
+              <thead><tr><th>Section</th><th class="r">Invoices</th><th class="r">Taxable</th><th class="r hide-s">Tax</th></tr></thead>
+              <tbody>
+                <tr><td class="name">B2B</td><td class="r num">142</td><td class="r num">18,42,600</td><td class="r num hide-s">2,21,112</td></tr>
+                <tr><td class="name">B2C (small)</td><td class="r num">3,906</td><td class="r num">21,08,300</td><td class="r num hide-s">2,52,996</td></tr>
+                <tr><td class="name">Credit / debit notes</td><td class="r num">11</td><td class="r num">−48,200</td><td class="r num hide-s">−5,784</td></tr>
+                <tr><td class="name">HSN summary</td><td class="r num"></td><td class="r num">39,02,700</td><td class="r num hide-s">4,68,324</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="box sum"><div class="ln"><span>Books vs return</span><b style="color:var(--ok)">Matched</b></div><div class="meter" style="margin-top:8px"><i style="width:100%"></i></div></div>
+        </div></div>
+      </div>
+
+      <!-- Banking -->
+      <div class="tab-panel" role="tabpanel">
+        <div>
+          <h3>Reconciliation that runs itself</h3>
+          <p>Connect your bank and payment feeds. Ryse matches every receipt and payout to its entry and flags only the odd one out.</p>
+          <ul class="ticks">
+            <li>Bank and UPI settlements matched automatically</li>
+            <li>Credit collections on UPI posted back to the right party</li>
+            <li>Mismatches highlighted for a one-click review</li>
+          </ul>
+          <a href="contact.html" class="link-arrow">See it on your data <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="ui"><div class="ui-main">
+          <div class="ui-h"><h6>Bank reconciliation<small>Current account ····4821</small></h6><span class="tg ok">98.4% matched</span></div>
+          <div class="box">
+            <table class="t">
+              <thead><tr><th>Bank entry</th><th class="r">Amount</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td class="name">NEFT · City Care Pharmacy</td><td class="r num">18,640.00</td><td><span class="tg ok">Matched</span></td></tr>
+                <tr><td class="name">UPI settlement</td><td class="r num">8,190.00</td><td><span class="tg ok">Matched</span></td></tr>
+                <tr><td class="name">Cash deposit</td><td class="r num">5,000.00</td><td><span class="tg ok">Matched</span></td></tr>
+                <tr><td class="name">UPI · R. Verma (credit)</td><td class="r num">1,120.00</td><td><span class="tg ok">Matched</span></td></tr>
+                <tr><td class="name">Unknown credit</td><td class="r num">640.00</td><td><span class="tg warn">Review</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BENTO ================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Why teams switch</span>
+      <h2 class="h2">Built for the way Indian businesses actually work.</h2>
+    </div>
+    <div class="bento">
+      <div class="cell c4 rv">
+        <h3>Fast counter billing</h3>
+        <p>Search an item, pick the batch, take the payment. Stock, ledger and GST update the moment you save.</p>
+        <div class="vis bill-lines">
+          <div><span>Paracetamol 650 Tab × 2 · PCM2411</span><b>61.00</b></div>
+          <div><span>Vitamin D3 60K × 4 · VD6031</span><b>168.00</b></div>
+          <div class="total"><span>Total · paid on UPI</span><b>₹517.00</b></div>
+        </div>
+      </div>
+      <div class="cell c2 rv d1">
+        <h3>Multi-firm</h3>
+        <p>Every GST firm under one login.</p>
+        <div class="vis firm-list">
+          <div class="on"><i style="background:linear-gradient(135deg,#8b7bff,#45c8ff)"></i>Lahurabir Medical<em>09AAB…</em></div>
+          <div><i style="background:linear-gradient(135deg,#f59e0b,#ef4444)"></i>Varanasi Distributors<em>09AAC…</em></div>
+          <div><i style="background:linear-gradient(135deg,#10b981,#06b6d4)"></i>Sigra Pharma<em>09AAD…</em></div>
+        </div>
+      </div>
+      <div class="cell c2 rv">
+        <h3>Auto reconciliation</h3>
+        <p>Bank and UPI matched to your books.</p>
+        <div class="vis"><div class="ring"><div><b>98.4%</b><span>matched</span></div></div></div>
+      </div>
+      <div class="cell c2 rv d1">
+        <h3>Customer credit &amp; UPI</h3>
+        <p>Track credit and collect on UPI.</p>
+        <div class="vis khata">
+          <div class="qr" aria-hidden="true"><svg viewBox="0 0 21 21" shape-rendering="crispEdges"><path fill="#0b0d14" fill-rule="evenodd" d="M0 0h7v7H0zM1 1v5h5V1zM2 2h3v3H2zM14 0h7v7h-7zM15 1v5h5V1zM16 2h3v3h-3zM0 14h7v7H0zM1 15v5h5v-5zM2 16h3v3H2z"/><path fill="#0b0d14" d="M8 0h1v1H8zM10 1h1v1h-1zM12 2h1v1h-1zM9 3h1v1H9zM11 4h1v1h-1zM8 5h1v1H8zM12 6h1v1h-1zM10 6h1v1h-1zM10 8h1v1h-1zM9 9h1v1H9zM13 9h1v1h-1zM15 8h1v1h-1zM17 9h1v1h-1zM19 8h1v1h-1zM20 10h1v1h-1zM16 11h1v1h-1zM18 12h1v1h-1zM8 11h1v1H8zM11 12h1v1h-1zM14 13h1v1h-1zM9 14h1v1H9zM12 15h1v1h-1zM16 15h1v1h-1zM19 15h1v1h-1zM10 17h1v1h-1zM13 17h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM20 19h1v1h-1zM9 19h1v1H9zM12 20h1v1h-1zM17 20h1v1h-1zM1 9h1v1H1zM3 10h1v1H3zM5 9h1v1H5zM2 12h1v1H2zM4 12h1v1H4zM6 11h1v1H6zM0 11h1v1H0zM14 10h1v1h-1zM11 10h1v1h-1zM13 6h1v1h-1z"/></svg></div>
+          <div><span>R. Verma · due</span><b>₹1,860</b><span>Reminder sent</span></div>
+        </div>
+      </div>
+      <div class="cell c2 rv d2">
+        <h3>Expiry control</h3>
+        <p>Act before stock expires.</p>
+        <div class="vis bill-lines">
+          <div><span>Expiring in 30 days</span><b style="color:var(--warn)">14</b></div>
+          <div><span>Short stock</span><b style="color:var(--bad)">9</b></div>
+          <div><span>Ready to return</span><b>6</b></div>
+        </div>
+      </div>
+      <div class="cell c3 rv">
+        <h3>Multi-location, done right</h3>
+        <p>Every branch runs its own counter, stock and staff. You see one consolidated picture.</p>
+        <div class="vis branch-bars">
+          <div><span>Warehouse (B2B) <b>₹3.10L</b></span><div class="meter"><i style="width:100%"></i></div></div>
+          <div><span>Lahurabir (main) <b>₹1.42L</b></span><div class="meter"><i style="width:46%"></i></div></div>
+          <div><span>Sigra (branch) <b>₹86,300</b></span><div class="meter"><i style="width:28%"></i></div></div>
+        </div>
+      </div>
+      <div class="cell c3 rv d1">
+        <h3>All your integrations</h3>
+        <p>Payment gateway, UPI, bank statements, e-invoice and Tally-style exports, connected once.</p>
+        <div class="vis chips">
+          <span class="chip"><svg class="i"><use href="#i-check"/></svg>UPI</span>
+          <span class="chip"><svg class="i"><use href="#i-check"/></svg>Payment gateway</span>
+          <span class="chip"><svg class="i"><use href="#i-check"/></svg>Bank statements</span>
+          <span class="chip"><svg class="i"><use href="#i-check"/></svg>e-Invoice</span>
+          <span class="chip"><svg class="i"><use href="#i-check"/></svg>Tally-style export</span>
+          <span class="chip"><svg class="i"><use href="#i-check"/></svg>GSTR-1 / 3B</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- STAT STRIP -->
-<section class="stats">
-  <div class="container">
-    <div class="stat reveal"><b>Multi-firm</b><span>Bill many firms from one login</span></div>
-    <div class="stat reveal"><b>Retail + B2B</b><span>Counter and wholesale in one screen</span></div>
-    <div class="stat reveal"><b>&lt;24 hrs</b><span>Support resolution promise</span></div>
-    <div class="stat reveal"><b>Web + Mobile</b><span>Owner app &amp; customer app</span></div>
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section class="section" id="features">
-  <div class="container">
-    <div class="center reveal">
-      <span class="eyebrow">Features</span>
-      <h2>Everything your counter needs — nothing you don't</h2>
-      <p class="sub">Built with chemists and distributors, refined every week. If a workflow
-        doesn't fit your shop, we add it.</p>
+<!-- ================= INDUSTRIES ================= -->
+<section class="sec" id="industries" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head c rv">
+      <span class="kicker">Solutions</span>
+      <h2 class="h2">One platform. Tuned for your trade.</h2>
     </div>
-    <div class="grid grid-3">
-      <div class="card reveal"><div class="ico">🧾</div><h3>Multi-firm billing</h3><p>Run several GST firms under one company. Switch firm, series and place of supply without logging out.</p></div>
-      <div class="card reveal"><div class="ico">💊</div><h3>Pharmacy retail &amp; wholesale</h3><p>Batch, expiry, schedule-H, loose-pack and rate-per-unit for the counter; slabs, credit terms and dispatch for B2B.</p></div>
-      <div class="card reveal"><div class="ico">📦</div><h3>Inventory &amp; expiry control</h3><p>Live stock, near-expiry and short-stock alerts, purchase entry, and one-tap returns to the supplier.</p></div>
-      <div class="card reveal"><div class="ico">📊</div><h3>Perfect accounting</h3><p>Every bill posts to the ledger the moment it is saved. Day book, cash &amp; bank, P&amp;L and balance sheet always tally.</p></div>
-      <div class="card reveal"><div class="ico">🏦</div><h3>Auto bank reconciliation</h3><p>Connect your bank and payment feeds. Ryse matches receipts and payouts to entries automatically and flags the odd one out.</p></div>
-      <div class="card reveal"><div class="ico">🏬</div><h3>Multi-location, done right</h3><p>Each branch keeps its own stock, counter and staff, while owners see consolidated sales, stock and profit in one view.</p></div>
-      <div class="card reveal"><div class="ico">🧮</div><h3>GST returns ready</h3><p>GSTR-1, GSTR-3B and purchase-register exports that reconcile with your books — no month-end scramble.</p></div>
-      <div class="card reveal"><div class="ico">🤝</div><h3>Customer credit (khata)</h3><p>Track outstanding per customer, set limits, send reminders and collect on UPI — reconciled back automatically.</p></div>
-      <div class="card reveal"><div class="ico">🔌</div><h3>All your integrations</h3><p>Payment gateway, UPI, bank statements, e-invoice and tally-style exports — connected once, reconciled forever.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- SPLIT: accounting + reconciliation -->
-<section class="section">
-  <div class="container split">
-    <div class="reveal">
-      <span class="eyebrow">Accounting &amp; reconciliation</span>
-      <h2>Books that close themselves</h2>
-      <p class="sub" style="margin-bottom:0">Sales, purchases, payments and bank movement all land in
-        the same ledger in real time. Reconciliation isn't a monthly job — it's already done.</p>
-      <ul class="check-list">
-        <li>Bank &amp; UPI feeds matched to entries automatically, mismatches highlighted</li>
-        <li>Cash, bank, card and credit tender split captured on every bill</li>
-        <li>Best-in-market accuracy — P&amp;L, balance sheet and GST always agree</li>
-        <li>Auditor-ready exports whenever you need them</li>
-      </ul>
-    </div>
-    <div class="split-media reveal">
-      <div class="mini"><span>HDFC ····4821 — credit ₹12,400</span><span class="tag g">matched</span></div>
-      <div class="mini"><span>UPI settlement — ₹8,190</span><span class="tag g">matched</span></div>
-      <div class="mini"><span>Cash deposit — ₹5,000</span><span class="tag g">matched</span></div>
-      <div class="mini"><span>Unknown credit — ₹640</span><span class="tag">review</span></div>
-      <div class="mini"><b>Reconciled</b><b>98.4%</b></div>
+    <div class="inds">
+      <a class="ind rv" href="pharmacy.html" style="--glow:rgba(139,123,255,.35)">
+        <span class="big-ic"><svg class="i"><use href="#i-pill"/></svg></span>
+        <h3>Pharmacy</h3>
+        <p>For chemists and medical stores that bill fast and can't afford expired stock.</p>
+        <ul><li>Batch, expiry &amp; schedule-H</li><li>Loose-pack and rate-per-unit</li><li>Refill reminders for customers</li></ul>
+        <span class="link-arrow">Explore pharmacy <svg class="i"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="ind rv d1" href="retail.html" style="--glow:rgba(69,200,255,.3)">
+        <span class="big-ic"><svg class="i"><use href="#i-bag"/></svg></span>
+        <h3>Retail</h3>
+        <p>For shops and chains that want a quick counter and a clean set of books.</p>
+        <ul><li>Fast counter billing</li><li>Customer credit with UPI collection</li><li>Branded customer app</li></ul>
+        <span class="link-arrow">Explore retail <svg class="i"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="ind rv d2" href="wholesale.html" style="--glow:rgba(61,220,151,.25)">
+        <span class="big-ic"><svg class="i"><use href="#i-truck"/></svg></span>
+        <h3>Wholesale &amp; distribution</h3>
+        <p>For distributors and multi-firm businesses moving stock across locations.</p>
+        <ul><li>Rate slabs and credit terms</li><li>Stock transfers between branches</li><li>Consolidated, group-level GST</li></ul>
+        <span class="link-arrow">Explore wholesale <svg class="i"><use href="#i-arrow"/></svg></span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- SPLIT: multi-location -->
-<section class="section">
-  <div class="container split rev">
-    <div class="split-media reveal">
-      <div class="mini"><b>Lahurabir — main</b><span class="tag">₹1.42L today</span></div>
-      <div class="mini"><b>Sigra — branch</b><span class="tag">₹86,300 today</span></div>
-      <div class="mini"><b>Warehouse — B2B</b><span class="tag">₹3.10L today</span></div>
-      <div class="mini"><span>Stock transfer · Sigra → Main</span><span class="tag g">in transit</span></div>
-      <div class="mini"><b>Group total</b><b>₹5.38L</b></div>
+<!-- ================= APPS ================= -->
+<section class="sec" id="apps" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head c rv">
+      <span class="kicker">Mobile</span>
+      <h2 class="h2">Your business, in your pocket.</h2>
+      <p class="lede">Two apps, always in sync with the web: one for you and your staff, one for your customers.</p>
     </div>
-    <div class="reveal">
-      <span class="eyebrow">Multi-location</span>
-      <h2>Every branch its own shop — one clear picture for you</h2>
-      <p class="sub" style="margin-bottom:0">Each location bills independently with its own stock and staff.
-        Owners get consolidated sales, stock, expiry and profit across all of them, live.</p>
-      <ul class="check-list">
-        <li>Branch-wise stock, pricing and user roles</li>
-        <li>One-tap stock transfers with in-transit tracking</li>
-        <li>Consolidated dashboards and group-level GST</li>
-        <li>Open a new location in minutes, not days</li>
-      </ul>
+    <div class="apps-stage rv">
+      <div class="phone tilt-l" aria-hidden="true"><div class="scr">
+        <div class="notch"></div>
+        <div class="hello">Ryse for Business</div>
+        <div class="ttl">All branches</div>
+        <div class="hero-card"><span>Sales today</span><b>₹5,38,200</b><em>▲ 12% vs yesterday</em></div>
+        <div class="mini-grid"><div>Collections<b>₹4.61L</b></div><div>Credit due<b>₹62,400</b></div></div>
+        <div class="lst">
+          <div><span>Low stock</span><span class="tg warn">9 items</span></div>
+          <div><span>Near expiry</span><span class="tg warn">14 items</span></div>
+          <div><span>Bill #02291</span><b>₹517</b></div>
+          <div><span>Bill #02290</span><b>₹86</b></div>
+        </div>
+      </div></div>
+      <div class="phone tilt-r" aria-hidden="true"><div class="scr">
+        <div class="notch"></div>
+        <div class="hello">Lahurabir Medical</div>
+        <div class="ttl">My account</div>
+        <div class="hero-card" style="background:linear-gradient(135deg,#0ea5e9,#22c55e)"><span>Balance due</span><b>₹1,860</b><em>Pay on UPI</em></div>
+        <div class="mini-grid"><div>Bills<b>24</b></div><div>Next refill<b>3 days</b></div></div>
+        <div class="lst">
+          <div><span>Bill #02291</span><b>₹517</b></div>
+          <div><span>Prescription</span><span class="tg v">saved</span></div>
+          <div><span>Reorder regulars</span><span class="tg ok">1 tap</span></div>
+          <div><span>Bill #01874</span><b>₹1,343</b></div>
+        </div>
+      </div></div>
     </div>
-  </div>
-</section>
-
-<!-- APPS -->
-<section class="section" id="apps">
-  <div class="container">
-    <div class="center reveal">
-      <span class="eyebrow">Mobile</span>
-      <h2>Two apps. Your whole counter in your pocket.</h2>
-      <p class="sub">Everything stays in sync with the web app — bill from the shop floor, and let
-        customers carry their bills and khata with them.</p>
-    </div>
-    <div class="apps">
-      <div class="app reveal">
-        <div class="ico">📱</div>
+    <div class="app-copy">
+      <div class="app-card rv">
         <h3>Ryse for Business</h3>
-        <p>For owners and staff — run the shop from anywhere.</p>
-        <ul>
-          <li>Bill, add purchases and check stock on the move</li>
-          <li>Live sales, collections and cash position</li>
-          <li>Approve credit, send payment reminders</li>
-          <li>Same data as the web app, instantly synced</li>
-        </ul>
+        <p>For owners and staff. Run the shop from anywhere.</p>
+        <ul class="ticks"><li>Bill, add purchases and check stock on the move</li><li>Live sales, collections and cash position</li><li>Approve credit and send payment reminders</li></ul>
       </div>
-      <div class="app reveal">
-        <div class="ico">🛍️</div>
+      <div class="app-card rv d1">
         <h3>Ryse for Customers</h3>
-        <p>A branded app for your customers — loyalty without the paperwork.</p>
-        <ul>
-          <li>All past bills and prescriptions in one place</li>
-          <li>See khata balance and pay on UPI</li>
-          <li>Reorder regular medicines in a tap</li>
-          <li>Refill and expiry reminders</li>
-        </ul>
+        <p>A branded app for your customers. Loyalty without the paperwork.</p>
+        <ul class="ticks"><li>All past bills and prescriptions in one place</li><li>See credit balance and pay on UPI</li><li>Reorder regular medicines and get refill reminders</li></ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WHY -->
-<section class="section" id="why">
-  <div class="container split">
-    <div class="reveal">
-      <span class="eyebrow">Why Ryse</span>
-      <h2>Software that bends to your shop — not the other way around</h2>
-      <p class="sub" style="margin-bottom:0">We're a small team that answers the phone. You get a product
-        that keeps improving and a partner that actually listens.</p>
+<!-- ================= ONBOARDING ================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Onboarding</span>
+      <h2 class="h2">From your old software to Ryse, handled with you.</h2>
     </div>
-    <div class="reveal">
-      <ul class="check-list" style="margin-top:0">
-        <li><b>Flexible by design</b> — series, pricing, print formats and workflows configured to how you already work</li>
-        <li><b>Features on request</b> — tell us what your business needs and we build it into your plan</li>
-        <li><b>Dedicated to customers</b> — onboarding, data migration and training handled with you</li>
-        <li><b>24-hour resolution</b> — raise an issue, get it fixed within a day</li>
-        <li><b>Best-in-market accounting</b> — accuracy and reconciliation you can hand straight to your auditor</li>
-        <li><b>Made in India</b> — built in Varanasi, priced for Indian businesses</li>
-      </ul>
+    <div class="steps">
+      <div class="step rv"><h3>Demo on your data</h3><p>A 20-minute walkthrough with your own firm, items and a sample bill.</p></div>
+      <div class="step rv d1"><h3>Setup &amp; migration</h3><p>We set up your firms and branches and help bring across your items, parties and opening balances.</p></div>
+      <div class="step rv d2"><h3>Staff training</h3><p>Your counter staff and accountant trained on the workflows they use every day.</p></div>
+      <div class="step rv d3"><h3>Go live, supported</h3><p>Raise any issue on phone, WhatsApp or email and get it resolved within 24 hours.</p></div>
     </div>
   </div>
 </section>
 
-<!-- PRICING -->
-<section class="section" id="pricing">
-  <div class="container">
-    <div class="center reveal">
-      <span class="eyebrow">Pricing</span>
-      <h2>Simple plans. No surprises.</h2>
-      <p class="sub">Start with a free trial. Move up any time. Billed monthly or annually, in INR. Prices exclude GST.</p>
+<!-- ================= SECURITY ================= -->
+<section class="sec" id="security" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Security</span>
+      <h2 class="h2">Your data, protected and in India.</h2>
     </div>
-    <div class="price">
-      <div class="plan reveal">
+    <div class="sec-grid">
+      <div class="feat rv"><div class="fi"><svg class="i"><use href="#i-cloud"/></svg></div><h4>Hosted in India</h4><p>Runs on Microsoft Azure infrastructure in India.</p></div>
+      <div class="feat rv d1"><div class="fi"><svg class="i"><use href="#i-lock"/></svg></div><h4>Encrypted in transit</h4><p>Every connection to Ryse is served over HTTPS.</p></div>
+      <div class="feat rv d2"><div class="fi"><svg class="i"><use href="#i-db"/></svg></div><h4>Regular backups</h4><p>Your books are backed up on a regular schedule.</p></div>
+      <div class="feat rv d3"><div class="fi"><svg class="i"><use href="#i-key"/></svg></div><h4>Role-based access</h4><p>Branch-wise user roles control who sees and does what.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="sec" id="pricing" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head c rv">
+      <span class="kicker">Pricing</span>
+      <h2 class="h2">Simple plans. No surprises.</h2>
+      <p class="lede">Start with a free trial. Billed monthly or annually, in INR.</p>
+    </div>
+    <div class="plans">
+      <div class="plan rv">
         <h3>Starter</h3>
-        <div class="amt">₹499<small>/mo</small></div>
-        <div class="who">Single shop finding its feet</div>
-        <ul>
+        <p class="for">A single shop finding its feet</p>
+        <div class="amt"><b>₹499</b><span>/ month</span></div>
+        <div class="gst">Excludes GST</div>
+        <a href="contact.html" class="btn btn-line">Start free trial</a>
+        <ul class="ticks">
           <li>1 firm, 1 location, 1 user</li>
           <li>Retail billing &amp; inventory</li>
           <li>Basic GST reports</li>
           <li>Email support</li>
         </ul>
-        <a href="contact.html" class="btn btn-ghost">Start free trial</a>
       </div>
-      <div class="plan featured reveal">
+      <div class="plan hot rv d1">
+        <span class="badge">Most popular</span>
         <h3>Business</h3>
-        <div class="amt">₹999<small>/mo</small></div>
-        <div class="who">Growing pharmacy or retail store</div>
-        <ul>
+        <p class="for">A growing pharmacy or retail store</p>
+        <div class="amt"><b>₹999</b><span>/ month</span></div>
+        <div class="gst">Excludes GST</div>
+        <a href="contact.html" class="btn btn-white">Start free trial</a>
+        <ul class="ticks">
           <li>1 firm, 1 location, 5 users</li>
           <li>Retail + wholesale billing</li>
           <li>Full accounting &amp; GST returns</li>
@@ -251,106 +663,127 @@
           <li>UPI collection &amp; auto reconciliation</li>
           <li>Priority 24-hour support</li>
         </ul>
-        <a href="contact.html" class="btn btn-primary">Start free trial</a>
       </div>
-      <div class="plan reveal">
+      <div class="plan rv d2">
         <h3>Multi-firm / Multi-store</h3>
-        <div class="amt">₹1,999<small>/mo</small></div>
-        <div class="who">Distributors &amp; multi-location owners</div>
-        <ul>
+        <p class="for">Distributors &amp; multi-location owners</p>
+        <div class="amt"><b>₹1,999</b><span>/ month</span></div>
+        <div class="gst">Excludes GST</div>
+        <a href="contact.html" class="btn btn-line">Talk to sales</a>
+        <ul class="ticks">
           <li>Multiple firms &amp; locations</li>
           <li>Consolidated dashboards &amp; group GST</li>
           <li>Stock transfers &amp; branch roles</li>
           <li>All integrations included</li>
           <li>Dedicated onboarding &amp; custom features</li>
         </ul>
-        <a href="contact.html" class="btn btn-ghost">Talk to sales</a>
       </div>
     </div>
-    <p class="price-note">Need something specific? We tailor plans and features to your business — just ask.</p>
+
+    <p class="price-foot rv">Compare every feature on the <a href="pricing.html">pricing page</a>.</p>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="section" id="faq">
-  <div class="container">
-    <div class="center reveal">
-      <span class="eyebrow">FAQ</span>
-      <h2>Questions, answered</h2>
+<!-- ================= FAQ ================= -->
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <span class="kicker">FAQ</span>
+      <h2 class="h2">Questions, answered.</h2>
+      <p class="lede">Can't find what you're looking for? Talk to a real person.</p>
+      <div style="margin-top:28px"><a href="https://wa.me/919838483048" target="_blank" rel="noopener" class="btn btn-line"><svg class="i"><use href="#i-chat"/></svg>Chat on WhatsApp</a></div>
     </div>
-    <div class="faq reveal">
-      <details><summary>Can I bill more than one firm from a single account?</summary><p>Yes. Ryse is multi-firm — add as many GST firms as you need and switch firm, invoice series and place of supply while billing, without logging out.</p></details>
+    <div class="faq rv d1">
+      <details><summary>Can I bill more than one firm from a single account?</summary><p>Yes. Ryse is multi-firm. Add as many GST firms as you need and switch firm, invoice series and place of supply while billing, without logging out.</p></details>
       <details><summary>Does it handle both retail counter and wholesale?</summary><p>Yes. The same product does fast counter billing with batch and expiry, and B2B billing with rate slabs, credit terms and dispatch details.</p></details>
       <details><summary>How does auto reconciliation work?</summary><p>You connect your bank statement and payment/UPI feeds. Ryse matches each credit and payout to the corresponding entry in your books automatically and flags anything that doesn't match for a quick review.</p></details>
-      <details><summary>Is there a mobile app?</summary><p>Two — "Ryse for Business" for owners and staff, and "Ryse for Customers" so your customers can see bills, pay their khata and reorder. Both stay in sync with the web app.</p></details>
+      <details><summary>Is there a mobile app?</summary><p>Two: "Ryse for Business" for owners and staff, and "Ryse for Customers" so your customers can see bills, pay their dues and reorder. Both stay in sync with the web app.</p></details>
       <details><summary>Can you add a feature my business needs?</summary><p>Yes. Tell us the workflow and we build it into your plan. A large part of Ryse exists because customers asked for it.</p></details>
       <details><summary>What is your support promise?</summary><p>We aim to resolve every issue you raise within 24 hours, and you can reach a real person on phone, WhatsApp or email.</p></details>
       <details><summary>Where is my data stored?</summary><p>On Microsoft Azure infrastructure in India, over HTTPS, with regular backups. See our <a href="privacy.html">Privacy Policy</a>.</p></details>
+
     </div>
   </div>
 </section>
 
-<!-- CTA BAND -->
-<section class="section cta-band center">
-  <div class="container reveal">
-    <h2>Ready to see Ryse on your own data?</h2>
-    <p>Book a 20-minute demo. We'll set up your firm, import a sample and show you the counter.</p>
-    <div class="cta-row" style="justify-content:center">
-      <a href="contact.html" class="btn btn-primary btn-lg">Book a demo</a>
-      <a href="tel:+919838483048" class="btn btn-ghost btn-lg">Call +91 98384 83048</a>
+<!-- ================= CTA ================= -->
+<section>
+  <div class="wrap">
+    <div class="final rv">
+      <h2><span class="fade-text">See Ryse on</span> <span class="grad-text">your own data.</span></h2>
+      <p>Book a 20-minute demo. We'll set up your firm, import a sample and show you the counter.</p>
+      <div class="hero-cta">
+        <a href="contact.html" class="btn btn-white btn-lg">Book a free demo <svg class="i arrow"><use href="#i-arrow"/></svg></a>
+        <a href="tel:+919838483048" class="btn btn-line btn-lg"><svg class="i"><use href="#i-call"/></svg>+91 98384 83048</a>
+      </div>
     </div>
+
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="brand"><span class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="9" height="14" rx="1.5" fill="currentColor" fill-opacity="0.95"/><rect x="13" y="3" width="9" height="16" rx="1.5" fill="currentColor" fill-opacity="0.65"/></svg></span>Ryse</a>
-        <p class="blurb">Billing, inventory and accounting for pharmacies, retail stores and
-          distributors. Made in Varanasi, India.</p>
+</main>
+
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div class="ftr-brand">
+        <a href="index.html" class="logo"><svg><use href="#logo"/></svg>Ryse</a>
+        <p>Billing, inventory, GST and accounting for pharmacies, retail stores and distributors. Made in Varanasi, India.</p>
+        <span class="made"><i></i>Built in India · Hosted in India</span>
       </div>
       <div>
-        <h4>Product</h4>
-        <a href="#features">Features</a>
-        <a href="#apps">Mobile apps</a>
-        <a href="#pricing">Pricing</a>
-        <a href="https://app.myryse.in/login">Sign in</a>
+        <h5>Product</h5>
+        <ul>
+          <li><a href="index.html#modules">Billing &amp; invoicing</a></li>
+          <li><a href="index.html#modules">Inventory</a></li>
+          <li><a href="index.html#modules">Accounting &amp; GST</a></li>
+          <li><a href="index.html#apps">Mobile apps</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="https://app.myryse.in/login">Sign in</a></li>
+        </ul>
       </div>
       <div>
-        <h4>Company</h4>
-        <a href="about.html">About Us</a>
-        <a href="contact.html">Contact Us</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="refund.html">Refund &amp; Cancellation</a>
-        <a href="shipping.html">Shipping &amp; Delivery</a>
+        <h5>Solutions</h5>
+        <ul>
+          <li><a href="pharmacy.html">Pharmacy</a></li>
+          <li><a href="retail.html">Retail</a></li>
+          <li><a href="wholesale.html">Wholesale &amp; distribution</a></li>
+        </ul>
       </div>
       <div>
-        <h4>Contact</h4>
-        <a href="tel:+919838483048">+91 98384 83048</a>
-        <a href="tel:+919919483048">+91 99194 83048</a>
-        <a href="mailto:support@myryse.in">support@myryse.in</a>
-        <a style="cursor:default">Siddharthpooram Phase 1, Gidhauli,<br>Mughalsarai, Chandauli, UP 232101, India</a>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="refund.html">Refund &amp; Cancellation</a></li>
+          <li><a href="shipping.html">Shipping &amp; Delivery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+919838483048">+91 98384 83048</a></li>
+          <li><a href="tel:+919919483048">+91 99194 83048</a></li>
+          <li><a href="mailto:support@myryse.in">support@myryse.in</a></li>
+          <li class="addr">Siddharthpooram Phase 1, Gidhauli, Mughalsarai, Chandauli, UP 232101, India</li>
+        </ul>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© <span id="yr"></span> Ryse Technologies. All rights reserved. This website is managed by Rahul Kumar.</span>
-      <span>Udyam Reg. No. UDYAM-UP-19-0047002 · Siddharthpooram Phase 1, Gidhauli, Mughalsarai, Chandauli, UP 232101 · support@myryse.in</span>
+    <div class="ftr-big" aria-hidden="true">Ryse</div>
+    <div class="ftr-bot">
+      <span>© <span id="yr">2026</span> Ryse Technologies. All rights reserved. This website is managed by Rahul Kumar.</span>
+      <span>Udyam Reg. No. UDYAM-UP-19-0047002</span>
     </div>
   </div>
 </footer>
 
-<script>
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold:0.12});
-  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-  document.querySelectorAll('#nav a').forEach(function(a){
-    a.addEventListener('click', function(){ document.getElementById('nav').classList.remove('open'); });
-  });
-</script>
+<a class="wa" href="https://wa.me/919838483048" target="_blank" rel="noopener" aria-label="Chat with Ryse on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2z"/><path fill="#25d366" d="M8.6 7.2c.2-.4.4-.4.7-.4h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2 2.1.4.2.6.3.8.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.4.4 0 .5-.1 1.2-.6 1.6-.5.4-1.3.7-2.2.5-1.3-.3-2.7-1-4-2.2-1.3-1.3-2.1-2.8-2.4-3.9-.2-.9.2-1.9.7-2.5z"/></svg>
+</a>
+
+<script src="site.js" defer></script>
 </body>
 </html>

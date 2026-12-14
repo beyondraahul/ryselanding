@@ -4,6 +4,7 @@
     { "route": "/contact", "rewrite": "/contact.html" },
     { "route": "/privacy", "rewrite": "/privacy.html" },
     { "route": "/privacy-policy", "rewrite": "/privacy.html" },
+    { "route": "/delete-account", "rewrite": "/delete-account.html" },
     { "route": "/terms", "rewrite": "/terms.html" },
     { "route": "/terms-and-conditions", "rewrite": "/terms.html" },
     { "route": "/refund", "rewrite": "/refund.html" },
@@ -12,7 +13,10 @@
     { "route": "/shipping", "rewrite": "/shipping.html" },
     { "route": "/shipping-policy", "rewrite": "/shipping.html" },
     { "route": "/shipping-and-delivery", "rewrite": "/shipping.html" },
-    { "route": "/pricing", "redirect": "/#pricing", "statusCode": 301 }
+    { "route": "/pricing", "rewrite": "/pricing.html" },
+    { "route": "/pharmacy", "rewrite": "/pharmacy.html" },
+    { "route": "/retail", "rewrite": "/retail.html" },
+    { "route": "/wholesale", "rewrite": "/wholesale.html" }
   ],
   "navigationFallback": {
     "rewrite": "/index.html",

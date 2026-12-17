@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://myryse.in/sitemap.xml
+Sitemap: https://www.myryse.in/sitemap.xml

@@ -47,8 +47,9 @@
   ],
   "navigationFallback": {
     "rewrite": "/index.html",
-    "exclude": ["*.css", "*.js", "*.png", "*.jpg", "*.svg", "*.ico", "*.html"]
+    "exclude": ["*.css", "*.js", "*.png", "*.jpg", "*.webp", "*.svg", "*.ico", "*.html", "*.xml", "*.txt", "*.webmanifest"]
   },
+  "mimeTypes": { ".webmanifest": "application/manifest+json" },
   "globalHeaders": {
     "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
     "X-Content-Type-Options": "nosniff",

@@ -16,7 +16,21 @@
     { "route": "/pricing", "rewrite": "/pricing.html" },
     { "route": "/pharmacy", "rewrite": "/pharmacy.html" },
     { "route": "/retail", "rewrite": "/retail.html" },
-    { "route": "/wholesale", "rewrite": "/wholesale.html" }
+    { "route": "/wholesale", "rewrite": "/wholesale.html" },
+    { "route": "/best-pharmacy-software", "rewrite": "/best-pharmacy-software.html" },
+    { "route": "/medical-store-software", "rewrite": "/medical-store-software.html" },
+    { "route": "/pharmacy-inventory-software", "rewrite": "/pharmacy-inventory-software.html" },
+    { "route": "/pharma-distributor-software", "rewrite": "/pharma-distributor-software.html" },
+    { "route": "/pharmacy-software", "redirect": "/pharmacy", "statusCode": 301 },
+    { "route": "/pharmacy-billing-software", "redirect": "/pharmacy", "statusCode": 301 },
+    { "route": "/pharmacy-management-software", "redirect": "/pharmacy", "statusCode": 301 },
+    { "route": "/chemist-software", "redirect": "/medical-store-software", "statusCode": 301 },
+    { "route": "/chemist-shop-software", "redirect": "/medical-store-software", "statusCode": 301 },
+    { "route": "/medical-shop-software", "redirect": "/medical-store-software", "statusCode": 301 },
+    { "route": "/medical-store-billing-software", "redirect": "/medical-store-software", "statusCode": 301 },
+    { "route": "/pharmacy-stock-management", "redirect": "/pharmacy-inventory-software", "statusCode": 301 },
+    { "route": "/pharma-distribution-software", "redirect": "/pharma-distributor-software", "statusCode": 301 },
+    { "route": "/pharma-wholesale-software", "redirect": "/pharma-distributor-software", "statusCode": 301 }
   ],
   "navigationFallback": {
     "rewrite": "/index.html",

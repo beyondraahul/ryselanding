@@ -560,3 +560,32 @@ a.c-card:hover{border-color:rgba(139,123,255,.45);background:rgba(139,123,255,.0
 @media (max-width:720px){
   .menu{height:calc(100vh - 64px);height:calc(100dvh - 64px)}
 }
+
+/* SEO pages: breadcrumbs, guide prose, link cards */
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-family:var(--mono);font-size:12.5px;color:var(--dim);margin-bottom:26px}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:var(--violet-2)}
+.crumbs i{font-style:normal;opacity:.5}
+.page-hero .crumbs{justify-content:center}
+.feat h3{font-size:17px;margin-bottom:6px;letter-spacing:-.02em}
+a.feat.link{display:block;color:inherit;transition:border-color .2s,background .2s}
+a.feat.link:hover{border-color:rgba(139,123,255,.45);background:rgba(139,123,255,.05)}
+a.feat.link .link-arrow{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:14px;color:var(--violet-2)}
+a.feat.link .link-arrow .i{width:14px;height:14px}
+.prose{max-width:820px;margin:0 auto}
+.prose h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.035em;margin:64px 0 16px;scroll-margin-top:100px}
+.prose h3{font-size:18.5px;letter-spacing:-.02em;color:#fff;margin-bottom:6px}
+.prose p,.prose li{color:var(--text-2);font-size:16.5px;line-height:1.8}
+.prose p + p{margin-top:14px}
+.prose ul,.prose ol{padding-left:22px;display:grid;gap:8px;margin:16px 0}
+.prose a{color:var(--violet-2)}
+.prose a:hover{text-decoration:underline}
+.prose strong{color:#fff;font-weight:500}
+.prose .answer{padding:30px;border-radius:22px;border:1px solid rgba(139,123,255,.35);background:rgba(139,123,255,.06)}
+.prose .answer .kicker{margin-bottom:10px}
+.prose .check-list{list-style:none;padding:0;counter-reset:c;gap:14px}
+.prose .check-list li{position:relative;padding:24px 24px 24px 74px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.prose .check-list li::before{counter-increment:c;content:counter(c,decimal-leading-zero);position:absolute;left:24px;top:24px;font-family:var(--mono);font-size:14px;color:var(--violet-2)}
+.prose .check-list p{font-size:15.5px;color:var(--muted)}
+.prose .cmp-wrap{margin-top:16px}
+@media (max-width:720px){.prose .check-list li{padding:20px 20px 20px 60px}.prose .check-list li::before{left:20px;top:20px}}
